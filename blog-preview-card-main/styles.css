@@ -1,0 +1,75 @@
+body {
+  background-color: #f4d04e;
+  font-family: "Figtree", sans-serif;
+  display: flex;
+  flex-direction: column; /* Stack children vertically */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.card {
+  background-color: white;
+  border-radius: 1rem;
+  max-width: 350px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px hsl(0, 0%, 7%);
+  border: 1px solid hsl(0, 0%, 7%);
+}
+#image {
+  width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+.btn {
+  background-color: #f4d04e;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-weight: 800;
+  font-size: 0.875rem;
+}
+.description {
+  color: grey;
+  font-size: 1 rem;
+  margin: 0.5rem 0;
+}
+.title:hover {
+  color: #f4d04e;
+  cursor: pointer;
+}
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.author p {
+  margin-left: 0.9rem;
+  font-weight: 800;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 1rem;
+    height: auto;
+  }
+  .card {
+    max-width: 100%;
+  }
+}
+.attribution {
+  font-size: 0.85rem;
+  color: hsl(0, 0%, 40%);
+  text-align: center;
+  margin-top: 2rem;
+  letter-spacing: 0.02em;
+}
+.attribution a {
+  color: hsl(0, 0%, 20%);
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.attribution a:hover {
+  color: #f4d04e;
+}
